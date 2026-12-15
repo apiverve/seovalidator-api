@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_seovalidator: ^1.2.7
+  apiverve_seovalidator: ^1.2.8
 ```
 
 Then run:
@@ -54,14 +54,13 @@ void main() async {
   "data": {
     "url": "https://apiverve.com",
     "passed": false,
-    "issueCount": 6,
+    "issueCount": 5,
     "issues": [
       "Image missing 'alt' attribute: '/assets/img/hero-diagram.png'",
       "Image missing 'alt' attribute: '/assets/img/logo-mark.svg'",
       "External link missing 'rel' attribute: 'https://twitter.com/apiverve'",
       "External link missing 'rel' attribute: 'https://github.com/apiverve'",
-      "External link missing 'rel' attribute: 'https://status.apiverve.com'",
-      "Missing meta 'keywords' tag in head"
+      "External link missing 'rel' attribute: 'https://status.apiverve.com'"
     ],
     "checks": {
       "hasTitle": true,
@@ -77,7 +76,7 @@ void main() async {
       "externalLinksTotal": 10,
       "externalLinksMissingRel": 3
     },
-    "seoScore": 93,
+    "seoScore": 95,
     "grade": "A",
     "titleRelevance": 47.91,
     "descriptionRelevance": 51.65
