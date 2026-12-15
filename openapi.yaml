@@ -47,7 +47,7 @@ paths:
                 data:
                   url: https://apiverve.com
                   passed: false
-                  issueCount: 6
+                  issueCount: 5
                   issues:
                     - >-
                       Image missing 'alt' attribute:
@@ -62,7 +62,6 @@ paths:
                     - >-
                       External link missing 'rel' attribute:
                       'https://status.apiverve.com'
-                    - Missing meta 'keywords' tag in head
                   checks:
                     hasTitle: true
                     titleLength: 54
@@ -76,7 +75,7 @@ paths:
                     imagesMissingAlt: 2
                     externalLinksTotal: 10
                     externalLinksMissingRel: 3
-                  seoScore: 93
+                  seoScore: 95
                   grade: A
                   titleRelevance: 47.91
                   descriptionRelevance: 51.65
